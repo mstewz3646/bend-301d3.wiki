@@ -7,7 +7,7 @@
 * Are already used by most front-end developers
 
 **Common Tasks In Less Code**
-jQuery has methods that offer web developers simpler ways to perform common tasks such as:
+* jQuery has methods that offer web developers simpler ways to perform common tasks such as:
 * Loop through elements
 * Add / remove elements from the DOM tree
 * Handle events
@@ -15,11 +15,10 @@ jQuery has methods that offer web developers simpler ways to perform common task
 * Handle Ajax requests
 
 **Cross-Browser Compatibility**
-jQuery uses feature detection to find the best way to achieve a task.
-
+* jQuery uses feature detection to find the best way to achieve a task.
 
 **Pair Programming**
-*Four fundamental skills that help learn coding -
+* Four fundamental skills that help learn coding -
    1. Listening: learning and interpreting vocabulary.
    2. Speaking: using the correct words to communicate.
    3. Reading: understanding what written language intends to convey.
